@@ -1,0 +1,43 @@
+﻿<Window x:Class="Cooking.Views.RegWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Cooking.Views"
+        mc:Ignorable="d"
+        Title="Registration" Height="650" Width="750">
+    <Grid HorizontalAlignment="Center" Margin="0 60">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <TextBlock Grid.ColumnSpan="2" Text="Для регистрации необходимо заполнить все поля" FontSize="18" TextAlignment="Center"/>
+        
+            <StackPanel Margin="0 70 40 0" Grid.Column="0" >
+                <TextBlock Text="Имя" TextAlignment="Right" FontSize="18"/>
+                <TextBlock Text="Фамилия" TextAlignment="Right" Margin="0 15" FontSize="18"/>
+                <TextBlock Text="Логин" TextAlignment="Right" FontSize="18"/>
+                <TextBlock Text="Пароль" TextAlignment="Right" Margin="0 15" FontSize="18"/>
+                <TextBlock Text="Подтверждение пароля" TextAlignment="Right" FontSize="18"/>
+            <TextBlock Text="Email" TextAlignment="Right" FontSize="18" Margin=" 0 15"/>
+        </StackPanel>
+            <StackPanel Margin="0 60 40 0" Grid.Column="1">
+                <TextBox x:Name="tbFirstName" Width="200"/>
+                <TextBox x:Name="tbLastName" Margin="0 5" />
+                <TextBox x:Name="tbLogin"/>
+            <PasswordBox x:Name="tbPassword" Margin="0 3" />
+            <PasswordBox x:Name="tbAcceptPswd" />
+            <TextBox x:Name="tbEmail" Margin="0 5" />
+        </StackPanel>
+        <StackPanel Grid.ColumnSpan="2" Margin="0 120 0 0">
+            <Button x:Name="btnRegistration" Click="btnRegistration_Click"  Width="200" Content="Зарегистрироваться" Foreground="White" Margin="165 210 0 0"/>
+            <TextBlock Text="Зарегистрировались? Входите!" TextAlignment="Center" HorizontalAlignment="Center" Margin="160 10 0 0"/>
+            <Button x:Name="btnEnter" Content="Войти" Click="btnEnter_Click" Width="200" Foreground="White" Margin="160 10 0 0"/>
+        </StackPanel>
+       
+        <StackPanel Grid.Column="2" >
+            <Button x:Name="btnGenerate" Click="btnGenerate_Click" Width="200" Content="Сгенерировать пароль"  Margin="0 180" Foreground="White"/>
+        </StackPanel>
+    </Grid>
+</Window>

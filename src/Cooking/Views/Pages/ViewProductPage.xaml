@@ -1,0 +1,28 @@
+﻿<Page x:Class="Cooking.Views.Pages.ViewProductPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Cooking.Views.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="550" d:DesignWidth="600"
+      Title="ViewProduct" Loaded="ProductView_Loaded">
+
+    <Grid Background="White">
+        <TextBlock Text="Продукты" FontSize="24" FontWeight="Bold" TextAlignment="Center" Margin="0 50 0 0"/>
+        <DataGrid x:Name="dgProducts"  AutoGenerateColumns="False" Height="285" Width="440" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Продукт" Binding="{Binding Path=ProductName}" Width="120"/>
+                <DataGridTextColumn Header="Белки" Binding="{Binding Path=Proteins}" Width="110"/>
+                <DataGridTextColumn Header="Жиры" Binding="{Binding Path=Fats}" Width="120"/>
+                <DataGridTextColumn Header="Углеводы" Binding="{Binding Path=Carbohydrates}" Width="70"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0 380 0 0">
+            <Button x:Name="btnAddPR" Click="btnAddPR_Click" Content="Добавить" Foreground="White" Width="150" Margin="0 0 30 0"/>
+            <Button x:Name="btnExport" Click="btnExport_Click" Content="Экспорт в Excel" Width="200" Foreground="White" Margin="0 0 30 0"/>
+            <Button x:Name="btnDeletePR" Click="btnDeletePR_Click" Content="Удалить" Foreground="White" Width="150"/>
+        </StackPanel>
+
+    </Grid>
+</Page>

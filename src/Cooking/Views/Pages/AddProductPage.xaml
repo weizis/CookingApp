@@ -1,0 +1,37 @@
+﻿<Page x:Class="Cooking.Views.Pages.AddProductPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Cooking.Views.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="430" d:DesignWidth="500"
+      Title="AddProduct">
+
+    <Grid>
+        <Grid Background="White" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.ColumnSpan="2" Text="ДОБАВЛЕНИЕ ПРОДУКТА" TextAlignment="Center"
+                FontSize="20" FontWeight="Bold" Margin="0 30 0 20"/>
+            <StackPanel Grid.Column="0" Margin="0 90 40 0" HorizontalAlignment="Right">
+                <TextBlock Text="Продукт" TextAlignment="Right" FontSize="18"/>
+                <TextBlock Text="Белки" TextAlignment="Right" FontSize="18" Margin="0 15"/>
+                <TextBlock Text="Жиры" TextAlignment="Right" FontSize="18"/>
+                <TextBlock Text="Углеводы" TextAlignment="Right" FontSize="18" Margin="0 15"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1" Margin="0 80 ">
+                <TextBox x:Name="tbProductName" Width="170"/>
+                <TextBox x:Name="tbProteins" Width="170" Margin="0 15"/>
+                <TextBox  x:Name="tbFats" Width="170"/>
+                <TextBox x:Name="tbCarbo" Width="170" Margin="0 15"/>
+            </StackPanel>
+            <StackPanel Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnSave" Click="btnSave_Click" Content="Добавить" Width="150" Height="35" Margin="10 200 10 0"
+             Foreground="White"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Page>
